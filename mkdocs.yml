@@ -64,6 +64,7 @@ nav:
   - lesson53/lesson53.md
   - lesson54/lesson54.md
   - lesson55/lesson55.md
+  - lesson56/lesson56.md
 
 markdown_extensions:
   - admonition
